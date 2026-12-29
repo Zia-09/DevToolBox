@@ -36,8 +36,6 @@
     "clsx": "^2.1.1",
     "date-fns": "^3.6.0",
     "diff": "^9.0.0",
-    "eslint": "8.49.0",
-    "eslint-config-next": "14.2.5",
     "js-yaml": "^4.2.0",
     "lucide-react": "^0.446.0",
     "marked": "^18.0.5",
